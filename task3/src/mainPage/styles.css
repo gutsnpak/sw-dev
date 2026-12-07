@@ -15,6 +15,11 @@ body {
 :hover .outline_button {
     cursor: pointer;
 }
+.main__image_container img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
 
 .start_section {
     background-image: url("../../assets/surfing_main.jpg");
