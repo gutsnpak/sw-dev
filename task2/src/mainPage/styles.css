@@ -1,0 +1,19 @@
+.header__title {
+    display: flex;
+    justify-content: center;
+    color: #23aba4;
+    text-decoration: overline orange;
+}
+
+.main__title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    color: darkblue;
+    height: 90vh;
+    width: 25%;
+    background-image: url("../../assets/cat3.jpeg");
+    position: absolute;
+    right: 0;
+}
